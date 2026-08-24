@@ -31,6 +31,8 @@ Proje kök dizininde:
 docker compose up --build
 ```
 
+Servislerin durumunu proje kökünde `docker compose ps` ile kontrol edebilirsin.
+
 - Backend: http://localhost:8000
 - Frontend: http://localhost:3000
 - Admin panel: http://localhost:8000/admin (admin / admin12345)
