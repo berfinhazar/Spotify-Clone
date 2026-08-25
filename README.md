@@ -41,6 +41,8 @@ Servislerin durumunu proje kökünde `docker compose ps` ile kontrol edebilirsin
 
 Bir servis açılmazsa `docker compose logs backend` veya `docker compose logs frontend` ile ilgili çıktıyı incele.
 
+Geliştirme oturumu bittikten sonra proje kökünde `docker compose down` ile servisleri durdur.
+
 ### Yöntem 2: Manuel (Docker'sız)
 
 **Backend:**
