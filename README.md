@@ -37,6 +37,8 @@ Servislerin durumunu proje kökünde `docker compose ps` ile kontrol edebilirsin
 - Frontend: http://localhost:3000
 - Admin panel: http://localhost:8000/admin (admin / admin12345)
 
+Bir servis açılmazsa `docker compose logs backend` veya `docker compose logs frontend` ile ilgili çıktıyı incele.
+
 ### Yöntem 2: Manuel (Docker'sız)
 
 **Backend:**
