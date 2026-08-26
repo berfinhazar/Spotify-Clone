@@ -31,6 +31,8 @@ Proje kök dizininde:
 docker compose up --build
 ```
 
+Yerel veritabanına migration uygulamak için `docker compose exec backend python manage.py migrate` çalıştır.
+
 Servislerin durumunu proje kökünde `docker compose ps` ile kontrol edebilirsin.
 
 - Backend: http://localhost:8000
