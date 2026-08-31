@@ -50,6 +50,7 @@ python3 -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 python manage.py migrate
+python manage.py createsuperuser  # yönetim paneline erişim gerekiyorsa
 python manage.py seed_data    # örnek veri ekler (opsiyonel)
 python manage.py runserver
 ```
