@@ -55,7 +55,7 @@ npm install
 npm run dev
 ```
 
-Frontend http://localhost:3000 adresinde açılır ve backend'e http://localhost:8000/api üzerinden bağlanır.
+Manuel kurulumda frontend için `npm run dev` çıktısındaki adresi kullan. Frontend varsayılan olarak backend'e `http://localhost:8000/api` üzerinden bağlanır.
 
 ---
 
