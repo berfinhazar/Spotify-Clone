@@ -167,7 +167,7 @@ Spotify-Clone/
 | GET | `/api/artists/` | Sanatçıları listele |
 | GET | `/api/albums/` | Albümleri listele |
 | GET | `/api/songs/?search=xyz` | Şarkıları listele veya şarkı, albüm ve sanatçı adına göre ara |
-| POST | `/api/songs/{id}/toggle_favorite/` | Favorilere ekle/çıkar |
+| POST | `/api/songs/{id}/toggle_favorite/` | Favorilere ekle veya çıkar. Yanıt güncel durumu `is_favorited` alanında döndürür. |
 | GET/POST | `/api/playlists/` | Çalma listelerini listele / oluştur |
 | POST | `/api/playlists/{id}/add_song/` | Playliste şarkı ekle (body: `{"song_id": 3}`) |
 | POST | `/api/playlists/{id}/remove_song/` | Çalma listesinden şarkı çıkar (body: `{"song_id": 3}`) |
