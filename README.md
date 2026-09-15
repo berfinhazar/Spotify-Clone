@@ -173,6 +173,8 @@ Spotify-Clone/
 | POST | `/api/playlists/{id}/remove_song/` | Çalma listesinden şarkı çıkar (body: `{"song_id": 3}`) |
 | GET | `/api/favorites/` | Favori şarkıları listele |
 
+Çalma listesi uç noktaları oturumdaki kullanıcının kendi listelerini döndürür.
+
 Kimlik doğrulaması isteyen isteklere giriş yanıtındaki erişim belirtecini `Authorization: Bearer <access_token>` başlığıyla ekle. Süresi dolduğunda tablodaki yenileme uç noktasını kullan.
 
 Giriş akışını kontrol etmek için `GET /api/auth/me/` isteğini erişim belirteciyle gönder ve yanıtın oturum açtığın kullanıcıya ait olduğunu doğrula.
