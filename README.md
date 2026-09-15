@@ -166,7 +166,7 @@ Spotify-Clone/
 | POST | `/api/songs/{id}/toggle_favorite/` | Favorilere ekle/çıkar |
 | GET/POST | `/api/playlists/` | Çalma listelerini listele / oluştur |
 | POST | `/api/playlists/{id}/add_song/` | Playliste şarkı ekle (body: `{"song_id": 3}`) |
-| POST | `/api/playlists/{id}/remove_song/` | Playlistten şarkı çıkar |
+| POST | `/api/playlists/{id}/remove_song/` | Çalma listesinden şarkı çıkar (body: `{"song_id": 3}`) |
 | GET | `/api/favorites/` | Favori şarkıları listele |
 
 Kimlik doğrulaması isteyen isteklere giriş yanıtındaki erişim belirtecini `Authorization: Bearer <access_token>` başlığıyla ekle. Süresi dolduğunda tablodaki yenileme uç noktasını kullan.
