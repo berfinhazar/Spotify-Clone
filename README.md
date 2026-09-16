@@ -171,6 +171,8 @@ Spotify-Clone/
 
 Kimlik doğrulaması isteyen isteklere giriş yanıtındaki erişim belirtecini `Authorization: Bearer <access_token>` başlığıyla ekle. Süresi dolduğunda tablodaki yenileme uç noktasını kullan.
 
+Giriş akışını kontrol etmek için `GET /api/auth/me/` isteğini erişim belirteciyle gönder ve yanıtın oturum açtığın kullanıcıya ait olduğunu doğrula.
+
 ### API bağlantısını doğrulama
 
 Backend çalışırken tarayıcıdan `http://localhost:8000/api/songs/` adresini açıp JSON yanıtını kontrol et. Frontend'den yapılan istek başarısız olursa tarayıcının Network sekmesinde istek adresini ve HTTP durum kodunu kontrol et.
