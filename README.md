@@ -177,7 +177,6 @@ test etmek için). Gerçek ses dosyaları eklemek için:
 
 ## Notlar
 
-- `SECRET_KEY` ve `DEBUG=True` şu an geliştirme ortamı için ayarlanmış durumda; production'a
-  almadan önce `.env` dosyası ile güvenli hale getirilmeli.
+- Üretim ortamında `SECRET_KEY` için ayrı bir gizli değer tanımla, `DEBUG=False` kullan ve `ALLOWED_HOSTS` listesine backend'in alan adını ekle.
 - Veritabanı SQLite olarak ayarlandı (hızlı kurulum için). PostgreSQL'e geçmek istersen
   `core/settings.py` içindeki `DATABASES` bölümünü güncellemen yeterli.
