@@ -158,9 +158,7 @@ if config('CLOUDINARY_URL', default=''):
 else:
     MEDIA_URL = '/media/'
     MEDIA_ROOT = BASE_DIR / 'media'
-# Şarkı dosyaları, albüm kapakları vb. kullanıcı yüklemeli medya dosyaları için
-MEDIA_URL = '/media/'
-MEDIA_ROOT = BASE_DIR / 'media'
+
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
