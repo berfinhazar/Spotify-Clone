@@ -59,6 +59,10 @@ Frontend http://localhost:3000 adresinde açılır ve backend'e http://localhost
 
 ---
 
+### Frontend ve API bağlantısı
+
+Frontend farklı bir adrese dağıtılıyorsa Vercel'de `VITE_API_URL` değerini backend'in `/api` ile biten adresine ayarla ve frontend'i yeniden dağıt. Django tarafında `CORS_ALLOWED_ORIGINS` listesine frontend'in tam origin'ini (protokol ve alan adı) ekle.
+
 ## Proje Yapısı
 
 ```
