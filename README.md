@@ -162,6 +162,10 @@ Spotify-Clone/
 | POST | `/api/playlists/{id}/remove_song/` | Playlistten şarkı çıkar |
 | GET | `/api/favorites/` | Favori şarkıları listele |
 
+### API bağlantısını doğrulama
+
+Backend çalışırken tarayıcıdan `http://localhost:8000/api/songs/` adresini açıp JSON yanıtını kontrol et. Frontend'den yapılan istek başarısız olursa tarayıcının Network sekmesinde istek adresini ve HTTP durum kodunu kontrol et.
+
 ## Gerçek Müzik Dosyaları Ekleme
 
 Seed komutu (`seed_data`) demo amaçlı boş placeholder mp3 dosyaları oluşturur (player arayüzünü
