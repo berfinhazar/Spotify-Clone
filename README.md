@@ -68,6 +68,8 @@ Manuel kurulumda frontend için `npm run dev` çıktısındaki adresi kullan. Fr
 
 ---
 
+Üretim derlemesini yerelde kontrol etmek için `frontend` klasöründe `npm run build`, ardından `npm run preview` çalıştır. Önizleme adresini terminal çıktısından aç.
+
 ### Frontend ve API bağlantısı
 
 Vercel dağıtımında frontend proje dizini olarak `frontend` klasörünü seç. Buradaki `vercel.json`, uygulama içindeki bir adres doğrudan açıldığında isteği `index.html` dosyasına yönlendirir.
