@@ -169,7 +169,7 @@ Backend çalışırken tarayıcıdan `http://localhost:8000/api/songs/` adresini
 ## Gerçek Müzik Dosyaları Ekleme
 
 Seed komutu (`seed_data`) demo amaçlı boş placeholder mp3 dosyaları oluşturur (player arayüzünü
-test etmek için). Gerçek ses dosyaları eklemek için:
+test etmek için). Bir demo parçası oynatılmıyorsa yönetim panelinden ilgili kaydın `Audio file` alanını kontrol et. Gerçek ses dosyaları eklemek için:
 
 1. `/admin` paneline gir (admin / admin12345)
 2. Music > Songs bölümünden şarkıları düzenle, "Audio file" alanına gerçek bir .mp3 dosyası yükle
