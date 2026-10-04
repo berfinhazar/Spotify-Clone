@@ -173,7 +173,7 @@ Spotify-Clone/
 | GET/POST | `/api/playlists/` | Çalma listelerini listele / oluştur |
 | POST | `/api/playlists/{id}/add_song/` | Playliste şarkı ekle (body: `{"song_id": 3}`) |
 | POST | `/api/playlists/{id}/remove_song/` | Çalma listesinden şarkı çıkar (body: `{"song_id": 3}`) |
-| GET | `/api/favorites/` | Favori şarkıları listele |
+| GET | `/api/favorites/` | Oturumdaki kullanıcının favori şarkılarını listele |
 
 Çalma listesi uç noktaları oturumdaki kullanıcının kendi listelerini döndürür.
 
