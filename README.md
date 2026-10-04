@@ -164,7 +164,7 @@ Spotify-Clone/
 |---|---|---|
 | POST | `/api/auth/register/` | Kayıt ol |
 | POST | `/api/auth/login/` | Giriş yap (access + refresh token döner) |
-| POST | `/api/auth/login/refresh/` | Access token'ı yenile |
+| POST | `/api/auth/login/refresh/` | Erişim belirtecini yenile (body: `{"refresh": "<refresh_token>"}`) |
 | GET | `/api/auth/me/` | Giriş yapmış kullanıcı bilgisi |
 | GET | `/api/artists/` | Sanatçıları listele. Ada göre aramak için `?search=` kullan. |
 | GET | `/api/albums/` | Albümleri listele. Albüm veya sanatçı adına göre aramak için `?search=` kullan. |
