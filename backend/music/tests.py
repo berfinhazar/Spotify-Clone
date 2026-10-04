@@ -3,7 +3,7 @@ from django.urls import reverse
 from rest_framework import status
 from rest_framework.test import APITestCase
 
-from .models import Playlist
+from .models import Album, Artist, FavoriteSong, Playlist, Song
 
 
 class PlaylistTests(APITestCase):
@@ -29,3 +29,26 @@ class PlaylistTests(APITestCase):
 
         self.assertEqual(response.status_code, status.HTTP_404_NOT_FOUND)
         self.assertTrue(Playlist.objects.filter(pk=self.playlist.pk).exists())
+
+
+class FavoriteTests(APITestCase):
+    def test_toggle_adds_and_removes_the_same_song(self):
+        listener = get_user_model().objects.create_user(username="listener")
+        artist = Artist.objects.create(name="Test Artist")
+        album = Album.objects.create(title="Test Album", artist=artist)
+        song = Song.objects.create(
+            title="Test Song", album=album, artist=artist, audio_file="songs/test.mp3"
+        )
+        self.client.force_authenticate(user=listener)
+        url = reverse("song-toggle-favorite", args=[song.pk])
+        favorite = FavoriteSong.objects.filter(user=listener, song=song)
+
+        added = self.client.post(url)
+        self.assertEqual(added.status_code, status.HTTP_200_OK)
+        self.assertIs(added.data["is_favorited"], True)
+        self.assertTrue(favorite.exists())
+
+        removed = self.client.post(url)
+        self.assertEqual(removed.status_code, status.HTTP_200_OK)
+        self.assertIs(removed.data["is_favorited"], False)
+        self.assertFalse(favorite.exists())
