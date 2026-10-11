@@ -70,7 +70,7 @@ Manuel kurulumda frontend için `npm run dev` çıktısındaki adresi kullan. Fr
 
 Vercel dağıtımında frontend proje dizini olarak `frontend` klasörünü seç. Buradaki `vercel.json`, uygulama içindeki bir adres doğrudan açıldığında isteği `index.html` dosyasına yönlendirir.
 
-Frontend farklı bir adrese dağıtılıyorsa Vercel'de `VITE_API_URL` değerini backend'in `/api` ile biten adresine ayarla ve frontend'i yeniden dağıt. Django tarafında `CORS_ALLOWED_ORIGINS` listesine frontend'in tam origin'ini (protokol ve alan adı) ekle.
+Frontend farklı bir adrese dağıtılıyorsa Vercel'de `VITE_API_URL` değerini backend'in `/api` ile biten adresine ayarla ve frontend'i yeniden dağıt. Django tarafında `CORS_ALLOWED_ORIGINS` listesine frontend'in tam origin'ini (protokol ve alan adı) ekle. `ALLOWED_HOSTS` için backend sunucusunun alan adını protokol olmadan yaz.
 
 ## Proje Yapısı
 
