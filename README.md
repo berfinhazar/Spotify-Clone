@@ -179,6 +179,8 @@ Giriş akışını kontrol etmek için `GET /api/auth/me/` isteğini erişim bel
 
 Backend çalışırken tarayıcıdan `http://localhost:8000/api/songs/` adresini açıp JSON yanıtını kontrol et. Frontend'den yapılan istek başarısız olursa tarayıcının Network sekmesinde istek adresini ve HTTP durum kodunu kontrol et.
 
+Dağıtımdan sonra test hesabıyla giriş yapıp bir çalma listesi oluştur ve listeye bir şarkı ekle. Sayfayı yenilediğinde şarkının listede kaldığını doğrula.
+
 ## Gerçek Müzik Dosyaları Ekleme
 
 Seed komutu (`seed_data`) demo amaçlı boş placeholder mp3 dosyaları oluşturur (player arayüzünü
